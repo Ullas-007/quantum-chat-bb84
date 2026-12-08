@@ -75,3 +75,10 @@ Commands are entered at the Alice prompt unless noted:
 | `quit` | Exit Alice's chat client. `exit` and `:q` are also accepted by Alice. |
 
 At `Bob>`, any ordinary text queues an encrypted message for Alice. Bob supports `:pool`, `:inbox`, and `:help`; queued messages are delivered when Alice next polls.
+
+## References
+
+1. C. H. Bennett and G. Brassard, "Quantum cryptography: Public key distribution and coin tossing," in *Proc. IEEE Int. Conf. Comput., Syst. Signal Process.*, Bangalore, India, Dec. 1984, pp. 175–179.
+2. P. W. Shor and J. Preskill, "Simple proof of security of the BB84 quantum key distribution protocol," *Phys. Rev. Lett.*, vol. 85, no. 2, pp. 441–444, Jul. 2000, doi: 10.1103/PhysRevLett.85.441.
+3. G. Brassard and L. Salvail, "Secret-key reconciliation by public discussion," in *Advances in Cryptology — EUROCRYPT '93* (Lecture Notes in Computer Science, vol. 765). Berlin, Germany: Springer, 1994, pp. 410–423, doi: 10.1007/3-540-48285-7_35.
+4. C. H. Bennett, G. Brassard, C. Crépeau, and U. M. Maurer, "Generalized privacy amplification," *IEEE Trans. Inf. Theory*, vol. 41, no. 6, pp. 1915–1923, Nov. 1995, doi: 10.1109/18.476316.
